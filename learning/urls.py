@@ -29,7 +29,8 @@ urlpatterns = [
     path("/",base),
     path("/",base),
     path("/",base),
-    path("/",base),
-    path("/",base),
-    path("/",base),
+
+    
+
+
 ]
