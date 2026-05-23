@@ -1,0 +1,21 @@
+{%extends "base.html"%}
+{%block start%}
+<table>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Course</th>
+      <th>Marks</th>
+    </tr>
+    
+    {%for peps in people%}
+    <tr>
+
+      <td>{{pepa.loop}}</td>
+      <td>{{peps.name}}</td>
+      <td>{{peps.age}}</td>
+    </tr>
+    {%endfor%}
+
+
+{%endblock%}

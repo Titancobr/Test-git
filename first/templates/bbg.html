@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{%block start%}
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Chronicles<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">Lifestyle</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero / Featured Post Section -->
+    <section class="featured-section">
+        <div class="featured-card">
+            <div class="featured-img"></div>
+            <div class="featured-content">
+                <span class="tag">Editor's Pick</span>
+                <h1 class="featured-title"><a href="#">The Future of Minimalist Digital Workspaces</a></h1>
+                <p class="featured-excerpt">Explore how intentional, distraction-free environment designs are rewriting the rules of modern productivity and creative freedom.</p>
+                <div class="meta-info">
+                    <img src="https://i.pravatar.cc/100?img=33" alt="Author" class="author-img">
+                    <div>
+                        <strong>Alex Mercer</strong>
+                        <p style="font-size: 12px;">May 18, 2026 • 5 min read</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="main-layout">
+
+        <!-- Blog Posts Area -->
+        <section class="articles-area">
+            <h2 class="section-title">Latest Articles</h2>
+
+            <div class="blog-grid">
+                <!-- Post 1 -->
+                <article class="post-card">
+                    <div class="post-img" style="background-image: url('https://picsum.photos/600/400?random=1');"></div>
+                    <div class="post-content">
+                        <span class="tag" style="background-color: rgba(30, 144, 255, 0.1); color: #1e90ff;">Technology</span>
+                        <h3 class="post-title"><a href="#">Designing with AI: Collaboration over Automation</a></h3>
+                        <p class="post-excerpt">How modern designers are leveraging machine learning frameworks to enhance their creative workflow rather than replace it.</p>
+                        <div class="meta-info">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Author" class="author-img">
+                            <div>
+                                <strong>Jane Doe</strong>
+                                <p style="font-size: 12px;">May 15, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="post-card">
+                    <div class="post-img" style="background-image: url('https://picsum.photos/600/400?random=2');"></div>
+                    <div class="post-content">
+                        <span class="tag" style="background-color: rgba(46, 213, 115, 0.1); color: #2ed573;">Travel</span>
+                        <h3 class="post-title"><a href="#">Hidden Escapes: Hidden Paths Across Kyoto</a></h3>
+                        <p class="post-excerpt">Stepping off the beaten tourist paths to discover the silent, moss-covered shrines tucked deeply away in Japan's cultural heart.</p>
+                        <div class="meta-info">
+                            <img src="https://i.pravatar.cc/100?img=60" alt="Author" class="author-img">
+                            <div>
+                                <strong>Marcus Cole</strong>
+                                <p style="font-size: 12px;">May 12, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="post-card">
+                    <div class="post-img" style="background-image: url('https://picsum.photos/600/400?random=3');"></div>
+                    <div class="post-content">
+                        <span class="tag" style="background-color: rgba(255, 165, 2, 0.1); color: #ffa502;">Lifestyle</span>
+                        <h3 class="post-title"><a href="#">The Art of Crafting Slow-Brewed Coffee</a></h3>
+                        <p class="post-excerpt">Why taking ten minutes out of your hectic morning routine to manually brew your coffee can drastically alter your focus for the day.</p>
+                        <div class="meta-info">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Author" class="author-img">
+                            <div>
+                                <strong>Sophia Rex</strong>
+                                <p style="font-size: 12px;">May 10, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="post-card">
+                    <div class="post-img" style="background-image: url('https://picsum.photos/600/400?random=4');"></div>
+                    <div class="post-content">
+                        <span class="tag" style="background-color: rgba(142, 68, 173, 0.1); color: #8e44ad;">Design</span>
+                        <h3 class="post-title"><a href="#">Why Brutalism is Creeping Back into Web Design</a></h3>
+                        <p class="post-excerpt">An analysis of why raw, unpolished, and hyper-functional aesthetics are gaining massive popularity against overly sleek apps.</p>
+                        <div class="meta-info">
+                            <img src="https://i.pravatar.cc/100?img=52" alt="Author" class="author-img">
+                            <div>
+                                <strong>Liam Vance</strong>
+                                <p style="font-size: 12px;">May 08, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sidebar Widgets -->
+        <aside class="sidebar">
+
+            <!-- About Widget -->
+            <div class="widget about-widget">
+                <h3 class="widget-title">About The Blog</h3>
+                <p style="color: var(--text-muted); font-size: 14px;">Welcome to Chronicles, a curated space dedicated to exploring modern design, seamless technology workflows, culture, and deep dives into intentional living.</p>
+            </div>
+
+            <!-- Categories Widget -->
+            <div class="widget">
+                <h3 class="widget-title">Categories</h3>
+                <ul class="categories-list">
+                    <li><a href="#">Technology</a> <span class="count">24</span></li>
+                    <li><a href="#">Design Insights</a> <span class="count">18</span></li>
+                    <li><a href="#">Lifestyle & Culture</a> <span class="count">12</span></li>
+                    <li><a href="#">Travel Reports</a> <span class="count">7</span></li>
+                </ul>
+            </div>
+
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Chronicles & Co. Built beautifully with pure HTML & CSS.</p>
+    </footer>
+
+{%endblock%}
