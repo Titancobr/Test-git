@@ -22,5 +22,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('basic/',basic),
     path('pep/',base),
-    
+    path("/",base),
+    path("/",base),
+    path("/",base),
 ]
